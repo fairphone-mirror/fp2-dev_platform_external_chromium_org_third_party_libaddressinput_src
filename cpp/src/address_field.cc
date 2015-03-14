@@ -14,10 +14,10 @@
 
 #include <libaddressinput/address_field.h>
 
+#include <libaddressinput/util/basictypes.h>
+
 #include <cstddef>
 #include <ostream>
-
-#include <libaddressinput/util/basictypes.h>
 
 using i18n::addressinput::AddressField;
 using i18n::addressinput::COUNTRY;
@@ -32,6 +32,7 @@ std::ostream& operator<<(std::ostream& o, AddressField field) {
     "SORTING_CODE",
     "POSTAL_CODE",
     "STREET_ADDRESS",
+    "ORGANIZATION",
     "RECIPIENT"
   };
   COMPILE_ASSERT(COUNTRY == 0, bad_base);

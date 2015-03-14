@@ -17,9 +17,9 @@
 
 #include <libaddressinput/address_field.h>
 #include <libaddressinput/address_problem.h>
+#include <libaddressinput/util/basictypes.h>
 
 #include <string>
-#include <vector>
 
 namespace i18n {
 namespace addressinput {
@@ -84,6 +84,8 @@ class Localization {
 
   // The string getter.
   std::string (*get_string_)(int);
+
+  DISALLOW_COPY_AND_ASSIGN(Localization);
 };
 
 }  // namespace addressinput
